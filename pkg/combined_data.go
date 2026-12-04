@@ -290,6 +290,7 @@ var DeviceTypesMap = map[string]map[string]*DeviceData{
     "Nvidia": DeviceTypesMapnvidia,
     "ONLINE USV-Systeme": DeviceTypesMaponline_usv_systeme,
     "OPNsense": DeviceTypesMapopnsense,
+    "OREI": DeviceTypesMaporei,
     "Olencom": DeviceTypesMapolencom,
     "Oncam": DeviceTypesMaponcam,
     "OpenEye": DeviceTypesMapopeneye,
